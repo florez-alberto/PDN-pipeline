@@ -1,0 +1,4 @@
+sample,raw_reads,raw_unique,filtered_reads,filtered_unique,primer_reads,primer_unique,protein_reads,protein_unique,tag_dna_reads,tag_dna_unique,tag_protein_reads,tag_protein_unique
+demo_A,2000,2000,2000,2000,1811,436,1811,296,1677,388,1677,262
+demo_B,2000,2000,2000,2000,1815,440,1815,285,1656,385,1656,241
+mock_sample,2000,2000,2000,2000,1814,430,1814,286,1671,383,1671,253

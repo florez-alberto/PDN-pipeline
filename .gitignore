@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux / system
+*~
+.directory
+.nfs*
+
+# Python bytecode / caches (machine-generated)
+__pycache__/
+*.py[cod]
+*.egg-info/

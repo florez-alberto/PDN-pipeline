@@ -1,0 +1,85 @@
+2026-12-08 14:22:14,199 [INFO] ============================================================
+2026-12-08 14:22:14,199 [INFO] Starting annex1 NGS pipeline
+2026-12-08 14:22:14,199 [INFO] Input directory : /var/.../xxxxxxx
+2026-12-08 14:22:14,199 [INFO] Outputs dir     : /Users/.../outputs
+2026-12-08 14:22:14,199 [INFO] Figures dir     : /Users/.../figures
+2026-12-08 14:22:14,199 [INFO] Log file        : /Users/.../outputs/logs/main.log
+2026-12-08 14:22:14,200 [INFO] Generating mock FASTQ: /var/.../xxxxxxx/mock_sample.fastq (sequences=2000, noise=0.01, score_noise=2.0)
+2026-12-08 14:22:14,483 [INFO] Input FASTQ files: ['mock_sample.fastq']
+2026-12-08 14:22:14,483 [INFO] .............................
+2026-12-08 14:22:14,483 [INFO] .............................
+2026-12-08 14:22:14,483 [INFO] Processing sample: mock_sample.fastq
+2026-12-08 14:22:14,792 [INFO] The total number of sequences is: 2000
+2026-12-08 14:22:14,792 [INFO] the number of unique raw sequences is: 2000
+2026-12-08 14:22:14,792 [INFO] The filtered sequence number is: 2000
+2026-12-08 14:22:14,792 [INFO] the number of unique accepted raw sequences is: 2000
+2026-12-08 14:22:14,859 [INFO] The amount of mock_sample.fastq DNA clean sequences is 1814
+2026-12-08 14:22:14,859 [INFO] The amount of unique mock_sample.fastq DNA sequences is 430
+2026-12-08 14:22:14,859 [INFO] The amount of mock_sample.fastq Protein clean sequences is 1814
+2026-12-08 14:22:14,859 [INFO] The amount of unique mock_sample.fastq protein sequences is 286
+2026-12-08 14:22:14,859 [INFO] .............................
+2026-12-08 14:22:14,935 [INFO] The amount of mock_sample.fastq DNA TAG clean sequences is 1671
+2026-12-08 14:22:14,935 [INFO] The amount of unique mock_sample.fastq DNA TAG sequences is 383
+2026-12-08 14:22:14,935 [INFO] The amount of mock_sample.fastq Protein TAG clean sequences is 1671
+2026-12-08 14:22:14,935 [INFO] The amount of unique mock_sample.fastq TAG protein sequences is 253
+2026-12-08 14:22:14,972 [INFO] .............................
+2026-12-08 14:22:14,972 [INFO] Wrote metrics summary: /Users/.../outputs/metrics_summary.csv
+2026-12-08 14:22:16,570 [INFO] ============================================================
+2026-12-08 14:22:16,570 [INFO] Starting annex1 NGS pipeline
+2026-12-08 14:22:16,570 [INFO] Input directory : /var/.../xxxxxxx
+2026-12-08 14:22:16,570 [INFO] Outputs dir     : /Users/.../outputs
+2026-12-08 14:22:16,570 [INFO] Figures dir     : /Users/.../figures
+2026-12-08 14:22:16,570 [INFO] Log file        : /Users/.../outputs/logs/main.log
+2026-12-08 14:22:16,570 [INFO] Input FASTQ files: ['demo_A.fastq', 'demo_B.fastq', 'mock_sample.fastq']
+2026-12-08 14:22:16,570 [INFO] .............................
+2026-12-08 14:22:16,571 [INFO] .............................
+2026-12-08 14:22:16,571 [INFO] Processing sample: demo_A.fastq
+2026-12-08 14:22:16,845 [INFO] The total number of sequences is: 2000
+2026-12-08 14:22:16,845 [INFO] the number of unique raw sequences is: 2000
+2026-12-08 14:22:16,845 [INFO] The filtered sequence number is: 2000
+2026-12-08 14:22:16,846 [INFO] the number of unique accepted raw sequences is: 2000
+2026-12-08 14:22:16,914 [INFO] The amount of demo_A.fastq DNA clean sequences is 1811
+2026-12-08 14:22:16,914 [INFO] The amount of unique demo_A.fastq DNA sequences is 436
+2026-12-08 14:22:16,914 [INFO] The amount of demo_A.fastq Protein clean sequences is 1811
+2026-12-08 14:22:16,914 [INFO] The amount of unique demo_A.fastq protein sequences is 296
+2026-12-08 14:22:16,914 [INFO] .............................
+2026-12-08 14:22:16,957 [INFO] The amount of demo_A.fastq DNA TAG clean sequences is 1677
+2026-12-08 14:22:16,957 [INFO] The amount of unique demo_A.fastq DNA TAG sequences is 388
+2026-12-08 14:22:16,958 [INFO] The amount of demo_A.fastq Protein TAG clean sequences is 1677
+2026-12-08 14:22:16,958 [INFO] The amount of unique demo_A.fastq TAG protein sequences is 262
+2026-12-08 14:22:16,983 [INFO] .............................
+2026-12-08 14:22:16,983 [INFO] .............................
+2026-12-08 14:22:16,983 [INFO] .............................
+2026-12-08 14:22:16,983 [INFO] Processing sample: demo_B.fastq
+2026-12-08 14:22:17,245 [INFO] The total number of sequences is: 2000
+2026-12-08 14:22:17,245 [INFO] the number of unique raw sequences is: 2000
+2026-12-08 14:22:17,245 [INFO] The filtered sequence number is: 2000
+2026-12-08 14:22:17,245 [INFO] the number of unique accepted raw sequences is: 2000
+2026-12-08 14:22:17,310 [INFO] The amount of demo_B.fastq DNA clean sequences is 1815
+2026-12-08 14:22:17,310 [INFO] The amount of unique demo_B.fastq DNA sequences is 440
+2026-12-08 14:22:17,311 [INFO] The amount of demo_B.fastq Protein clean sequences is 1815
+2026-12-08 14:22:17,311 [INFO] The amount of unique demo_B.fastq protein sequences is 285
+2026-12-08 14:22:17,311 [INFO] .............................
+2026-12-08 14:22:17,359 [INFO] The amount of demo_B.fastq DNA TAG clean sequences is 1656
+2026-12-08 14:22:17,359 [INFO] The amount of unique demo_B.fastq DNA TAG sequences is 385
+2026-12-08 14:22:17,359 [INFO] The amount of demo_B.fastq Protein TAG clean sequences is 1656
+2026-12-08 14:22:17,359 [INFO] The amount of unique demo_B.fastq TAG protein sequences is 241
+2026-12-08 14:22:17,383 [INFO] .............................
+2026-12-08 14:22:17,383 [INFO] .............................
+2026-12-08 14:22:17,383 [INFO] .............................
+2026-12-08 14:22:17,383 [INFO] Processing sample: mock_sample.fastq
+2026-12-08 14:22:17,650 [INFO] The total number of sequences is: 2000
+2026-12-08 14:22:17,651 [INFO] the number of unique raw sequences is: 2000
+2026-12-08 14:22:17,651 [INFO] The filtered sequence number is: 2000
+2026-12-08 14:22:17,651 [INFO] the number of unique accepted raw sequences is: 2000
+2026-12-08 14:22:17,718 [INFO] The amount of mock_sample.fastq DNA clean sequences is 1814
+2026-12-08 14:22:17,718 [INFO] The amount of unique mock_sample.fastq DNA sequences is 430
+2026-12-08 14:22:17,718 [INFO] The amount of mock_sample.fastq Protein clean sequences is 1814
+2026-12-08 14:22:17,718 [INFO] The amount of unique mock_sample.fastq protein sequences is 286
+2026-12-08 14:22:17,718 [INFO] .............................
+2026-12-08 14:22:17,763 [INFO] The amount of mock_sample.fastq DNA TAG clean sequences is 1671
+2026-12-08 14:22:17,763 [INFO] The amount of unique mock_sample.fastq DNA TAG sequences is 383
+2026-12-08 14:22:17,763 [INFO] The amount of mock_sample.fastq Protein TAG clean sequences is 1671
+2026-12-08 14:22:17,763 [INFO] The amount of unique mock_sample.fastq TAG protein sequences is 253
+2026-12-08 14:22:17,786 [INFO] .............................
+2026-12-08 14:22:17,786 [INFO] Wrote metrics summary: /Users/.../outputs/metrics_summary.csv

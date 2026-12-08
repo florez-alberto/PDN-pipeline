@@ -1,0 +1,225 @@
+============================================================
+[2026-12-08 14:22:18] 00_phred_plot.R --base /Users/.../test_output mock_sample MOCK demo_A A demo_B B
+Wrote /Users/.../test_output/figures/00_quality_and_metrics/phred_score_MOCK_A_B.svg 
+============================================================
+[2026-12-08 14:22:21] 01_count_summary.R --base /Users/.../test_output mock_sample demo_A demo_B
+............................................................
+File: mock_sample_count_protein.csv 
+Total number of reads: 1814 
+Number of unique protein sequences: 286 
+Unique sequences with count > 5: 8 (2.80% of uniques, 77.62% of reads)
+Unique sequences with count > 10: 7 (2.45% of uniques, 77.29% of reads)
+
+Distribution of unique sequences per frequency bin:
+    Bin N_uniques  Pct_reads
+    1-5       278 22.3814774
+   6-10         1  0.3307607
+  11-20         0  0.0000000
+  21-50         1  2.3153252
+ 51-100         1  3.1422271
+   >100         5 71.8302095
+
+Top 10 most abundant sequences:
+        Sequence Count
+ ATDWFLKLVQAMGTS   504
+ VSNPWLLFLKLPAQS   349
+ MDYAWLLYLKQPETS   194
+ IDYNPYLFLTLPAQQ   148
+ WDYNQWLFLMLPVSG   108
+ LDYQQLFLKLPASQT    57
+ VDYQPFLLKLPASTG    42
+ ATDWFLKLLQAMGTS     6
+ VSNPWLLFLKLPSQS     5
+ VSNPCLLFLKLPAQS     4
+
+............................................................
+File: demo_A_count_protein.csv 
+Total number of reads: 1811 
+Number of unique protein sequences: 296 
+Unique sequences with count > 5: 7 (2.36% of uniques, 78.08% of reads)
+Unique sequences with count > 10: 7 (2.36% of uniques, 78.08% of reads)
+
+Distribution of unique sequences per frequency bin:
+    Bin N_uniques Pct_reads
+    1-5       289 21.921590
+   6-10         0  0.000000
+  11-20         0  0.000000
+  21-50         1  2.429597
+ 51-100         1  2.981778
+   >100         5 72.667035
+
+Top 10 most abundant sequences:
+        Sequence Count
+ ATDWFLKLVQAMGTS   508
+ VSNPWLLFLKLPAQS   358
+ MDYAWLLYLKQPETS   195
+ IDYNPYLFLTLPAQQ   151
+ WDYNQWLFLMLPVSG   104
+ LDYQQLFLKLPASQT    54
+ VDYQPFLLKLPASTG    44
+ ATDWFLKLVQAKGTS     4
+ ATD*FLKLVQAMGTS     4
+ ATDWFLNLVQAMGTS     4
+
+............................................................
+File: demo_B_count_protein.csv 
+Total number of reads: 1815 
+Number of unique protein sequences: 285 
+Unique sequences with count > 5: 7 (2.46% of uniques, 78.07% of reads)
+Unique sequences with count > 10: 7 (2.46% of uniques, 78.07% of reads)
+
+Distribution of unique sequences per frequency bin:
+    Bin N_uniques Pct_reads
+    1-5       278 21.928375
+   6-10         0  0.000000
+  11-20         0  0.000000
+  21-50         1  2.369146
+ 51-100         3 12.451791
+   >100         3 63.250689
+
+Top 10 most abundant sequences:
+        Sequence Count
+ ATDWFLKLVQAMGTS   677
+ MDYAWLLYLKQPETS   260
+ VSNPWLLFLKLPAQS   211
+ IDYNPYLFLTLPAQQ    87
+ WDYNQWLFLMLPVSG    73
+ LDYQQLFLKLPASQT    66
+ VDYQPFLLKLPASTG    43
+ ATD*FLKLVQAMGTS     5
+ ATDWFLKLVQAMRTS     5
+ ATDWFLKLVHAMGTS     4
+
+============================================================
+[2026-12-08 14:22:22] 02_cumsum_plot.R --base /Users/.../test_output mock_sample
+[WARNING] Ignoring unknown parameters: `fun.y`
+[WARNING] `expand_scale()` was deprecated in ggplot2 3.3.0.
+ℹ Please use `expansion()` instead.
+[WARNING] `expand_scale()` was deprecated in ggplot2 3.3.0.
+ℹ Please use `expansion()` instead.
+[MESSAGE] No summary function supplied, defaulting to `mean_se()`[WARNING] Multiple components found; returning the first one. To return all, use `return_all = TRUE`.
+[WARNING] Ignoring unknown parameters: `fun.y`
+[MESSAGE] No summary function supplied, defaulting to `mean_se()`Wrote /Users/.../figures/01_abundance/mock_sample_cumsum.svg 
+Wrote /Users/.../figures/01_abundance/mock_sample_heatmap.svg 
+use default substitution matrix
+Wrote /Users/.../figures/01_abundance/mock_sample_msa.svg and /Users/.../figures/01_abundance/mock_sample_seqlogo.svg 
+============================================================
+[2026-12-08 14:22:31] 02_cumsum_plot.R --base /Users/... demo_A
+[WARNING] Ignoring unknown parameters: `fun.y`
+[WARNING] `expand_scale()` was deprecated in ggplot2 3.3.0.
+ℹ Please use `expansion()` instead.
+[WARNING] `expand_scale()` was deprecated in ggplot2 3.3.0.
+ℹ Please use `expansion()` instead.
+[MESSAGE] No summary function supplied, defaulting to `mean_se()`[WARNING] Multiple components found; returning the first one. To return all, use `return_all = TRUE`.
+[WARNING] Ignoring unknown parameters: `fun.y`
+[MESSAGE] No summary function supplied, defaulting to `mean_se()`Wrote /Users/.../figures/01_abundance/demo_A_cumsum.svg 
+Wrote /Users/.../figures/01_abundance/demo_A_heatmap.svg 
+use default substitution matrix
+Wrote /Users/.../figures/01_abundance/demo_A_msa.svg and /Users/.../figures/01_abundance/demo_A_seqlogo.svg 
+============================================================
+[2026-12-08 14:22:39] 02_cumsum_plot.R --base /Users/... demo_B
+[WARNING] Ignoring unknown parameters: `fun.y`
+[WARNING] `expand_scale()` was deprecated in ggplot2 3.3.0.
+ℹ Please use `expansion()` instead.
+[WARNING] `expand_scale()` was deprecated in ggplot2 3.3.0.
+ℹ Please use `expansion()` instead.
+[MESSAGE] No summary function supplied, defaulting to `mean_se()`[WARNING] Multiple components found; returning the first one. To return all, use `return_all = TRUE`.
+[WARNING] Ignoring unknown parameters: `fun.y`
+[MESSAGE] No summary function supplied, defaulting to `mean_se()`Wrote /Users/.../figures/01_abundance/demo_B_cumsum.svg 
+Wrote /Users/.../figures/01_abundance/demo_B_heatmap.svg 
+use default substitution matrix
+Wrote /Users/.../figures/01_abundance/demo_B_msa.svg and /Users/.../figures/01_abundance/demo_B_seqlogo.svg 
+============================================================
+[2026-12-08 14:22:48] 03_phenoGeno_tables.R --base /Users/... demo_A demo_B
+
+=== TOP demo_A SEQUENCES BY HIGHEST OBSERVED GENOTYPES ===
+Rank  1 | Sequence: ATDWFLKLVQAMGTS | Observed Genotypes: 6     | Possible Combinations: 24    | Count: 508   
+Rank  2 | Sequence: VSNPWLLFLKLPAQS | Observed Genotypes: 2     | Possible Combinations: 72    | Count: 358   
+Rank  3 | Sequence: MDYAWLLYLKQPETS | Observed Genotypes: 2     | Possible Combinations: 24    | Count: 195   
+Rank  4 | Sequence: IDYNPYLFLTLPAQQ | Observed Genotypes: 2     | Possible Combinations: 6     | Count: 151   
+Rank  5 | Sequence: VSNPWLLFLKLPSQS | Observed Genotypes: 1     | Possible Combinations: 72    | Count: 3     
+Rank  6 | Sequence: VSNPWLLFLNLPAQS | Observed Genotypes: 1     | Possible Combinations: 72    | Count: 3     
+Rank  7 | Sequence: VSNPWLLFRKLPAQS | Observed Genotypes: 1     | Possible Combinations: 72    | Count: 3     
+Rank  8 | Sequence: LDYQQLFLKLPASQT | Observed Genotypes: 1     | Possible Combinations: 36    | Count: 54    
+Rank  9 | Sequence: ATD*FLKLVQAMGTS | Observed Genotypes: 1     | Possible Combinations: 24    | Count: 4     
+Rank 10 | Sequence: ATDWFLKLVQAMGTY | Observed Genotypes: 1     | Possible Combinations: 24    | Count: 4     
+Rank 11 | Sequence: ATDWFRKLVQAMGTS | Observed Genotypes: 1     | Possible Combinations: 24    | Count: 3     
+Rank 12 | Sequence: MDYAWLLYLKQPETY | Observed Genotypes: 1     | Possible Combinations: 24    | Count: 3     
+Rank 13 | Sequence: WDYNQWLFLMLPVSG | Observed Genotypes: 1     | Possible Combinations: 18    | Count: 104   
+Rank 14 | Sequence: VDYQPFLLKLPASTG | Observed Genotypes: 1     | Possible Combinations: 16    | Count: 44    
+Rank 15 | Sequence: MDYAWLLYLKQPEIS | Observed Genotypes: 1     | Possible Combinations: 12    | Count: 3     
+Rank 16 | Sequence: ATDWFMKLVQAMGTS | Observed Genotypes: 1     | Possible Combinations: 8     | Count: 3     
+
+
+=== TOP demo_B SEQUENCES BY HIGHEST OBSERVED GENOTYPES ===
+Rank  1 | Sequence: ATDWFLKLVQAMGTS | Observed Genotypes: 5     | Possible Combinations: 24    | Count: 677   
+Rank  2 | Sequence: VSNPWLLFLKLPAQS | Observed Genotypes: 2     | Possible Combinations: 72    | Count: 211   
+Rank  3 | Sequence: MDYAWLLYLKQPETS | Observed Genotypes: 2     | Possible Combinations: 24    | Count: 260   
+Rank  4 | Sequence: VSNTWLLFLKLPAQS | Observed Genotypes: 1     | Possible Combinations: 72    | Count: 3     
+Rank  5 | Sequence: ATVWFLKLVQAMGTS | Observed Genotypes: 1     | Possible Combinations: 48    | Count: 3     
+Rank  6 | Sequence: LDYQQLFLKLPASQT | Observed Genotypes: 1     | Possible Combinations: 36    | Count: 66    
+Rank  7 | Sequence: ATD*FLKLVQAMGTS | Observed Genotypes: 1     | Possible Combinations: 24    | Count: 5     
+Rank  8 | Sequence: ATDWFLKLVQAMRTS | Observed Genotypes: 1     | Possible Combinations: 24    | Count: 5     
+Rank  9 | Sequence: ATDWFLKLVHAMGTS | Observed Genotypes: 1     | Possible Combinations: 24    | Count: 4     
+Rank 10 | Sequence: ATDWFLKRVQAMGTS | Observed Genotypes: 1     | Possible Combinations: 24    | Count: 3     
+Rank 11 | Sequence: ATDWSLKLVQAMGTS | Observed Genotypes: 1     | Possible Combinations: 24    | Count: 3     
+Rank 12 | Sequence: MDQAWLLYLKQPETS | Observed Genotypes: 1     | Possible Combinations: 24    | Count: 3     
+Rank 13 | Sequence: WDYNQWLFLMLPVSG | Observed Genotypes: 1     | Possible Combinations: 18    | Count: 73    
+Rank 14 | Sequence: VDYQPFLLKLPASTG | Observed Genotypes: 1     | Possible Combinations: 16    | Count: 43    
+Rank 15 | Sequence: IDYNPYLFLTLPAQQ | Observed Genotypes: 1     | Possible Combinations: 6     | Count: 87    
+
+============================================================
+[2026-12-08 14:22:49] 04_phenoGeno_charts.R --base /Users/... demo_A demo_B
+use default substitution matrix
+Wrote /Users/.../figures/02_pheno_geno/demo_A_msa_phenoGeno.svg and /Users/.../figures/02_pheno_geno/demo_A_seqlogo_phenoGeno.svg 
+use default substitution matrix
+Wrote /Users/.../figures/02_pheno_geno/demo_B_msa_phenoGeno.svg and /Users/.../figures/02_pheno_geno/demo_B_seqlogo_phenoGeno.svg 
+Wrote /Users/.../figures/02_pheno_geno/library_design_heatmap_FR.svg 
+Wrote /Users/.../figures/02_pheno_geno/library_design_heatmap_RR.svg 
+============================================================
+[2026-12-08 14:23:02] 05_selection_table.R --base /Users/... --samples mock_sample,demo_A,demo_B
+Wrote /Users/.../outputs/05_selection/tableSelection.csv and /Users/.../outputs/05_selection/tableSelection.tex 
+============================================================
+[2026-12-08 14:23:03] 06_selected_peptides_msa.R --base /Users/... --sample demo_A --top 15
+use default substitution matrix
+Wrote /Users/.../figures/03_selection_and_clustering/selected_msa.svg and /Users/.../figures/03_selection_and_clustering/selected_seqlogo.svg 
+Wrote /Users/.../figures/03_selection_and_clustering/selected_tree.svg and /Users/.../figures/03_selection_and_clustering/selected_tree_circular.svg 
+============================================================
+[2026-12-08 14:23:12] 07_clustering.R --base /Users/... --min-count 5 demo_A
+=== CLUSTER ASSIGNMENTS FOR HIGHLIGHTED PEPTIDES ===
+ATDWFLKLVQAMGTS (count: 508), cluster 1
+VSNPWLLFLKLPAQS (count: 358), cluster 2
+MDYAWLLYLKQPETS (count: 195), cluster 3
+IDYNPYLFLTLPAQQ (count: 151), cluster 4
+WDYNQWLFLMLPVSG (count: 104), cluster 5
+LDYQQLFLKLPASQT (count: 54), cluster 6
+VDYQPFLLKLPASTG (count: 44), cluster 7
+
+=== SEQUENCE COUNT PER CLUSTER ===
+ct
+1 2 3 4 5 6 7 
+1 1 1 1 1 1 1 
+Wrote /Users/.../outputs/05_selection/demo_A_clusters.csv 
+Wrote /Users/.../figures/03_selection_and_clustering/demo_A_circular_dendrogram.svg 
+Wrote /Users/.../figures/03_selection_and_clustering/demo_A_tree_rect.svg 
+============================================================
+[2026-12-08 14:23:13] 08_pipeline_metrics.R --base /Users/... --samples demo_A,demo_B --labels Demo A,Demo B
+Wrote /Users/.../figures/00_quality_and_metrics/pipeline_metrics_demo_A_demo_B.svg 
+                 Metric Library All_Reads Unique_Reads
+ Translation (In-Frame)  Demo A      1811          296
+        Primer Filtered  Demo A      1811          436
+       Quality Filtered  Demo A      2000         2000
+              Raw Reads  Demo A      2000         2000
+ Translation (In-Frame)  Demo B      1815          285
+        Primer Filtered  Demo B      1815          440
+       Quality Filtered  Demo B      2000         2000
+              Raw Reads  Demo B      2000         2000
+============================================================
+[2026-12-08 14:23:15] 09_processing_steps.R --base /Users/... --samples mock_sample,demo_A,demo_B
+[WARNING] Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead.
+[WARNING] Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead.
+[WARNING] `position_dodge()` requires non-overlapping x intervals.
+Wrote /Users/.../figures/00_quality_and_metrics/processing_step_counts.svg 
+Wrote /Users/.../outputs/00_phred/counts_table.csv and /Users/.../outputs/00_phred/counts_table.tex 
